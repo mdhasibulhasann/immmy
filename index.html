@@ -10,24 +10,32 @@
 <audio id="bgMusic" src="public/audio/birthday-music.mp3" loop preload="auto"></audio>
 <main>
 <section class="intro" id="home">
-  <span class="bow bow1">🎀</span><span class="bow bow2">🎀</span><span class="twinkle tw1">✦</span><span class="twinkle tw2">✧</span>
-  <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
-  <h1>A letter for <em>Immmy</em></h1><p class="intro-copy">A tiny bundle of memories, wrapped with love.</p>
-  <div class="envelope-wrap">
-    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the birthday envelope">
-      <div class="letter-peek"><small>A SPECIAL DELIVERY</small><span>For my favourite human</span><b>♡</b></div>
-      <div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div>
-      <div class="seal">I</div><div class="env-bow">🎀</div><div class="stamp">✦<small>FOR YOU</small></div>
+  <span class="sticker-bow bow1" aria-hidden="true"><i></i><b></b><em></em></span><span class="sticker-star star-one" aria-hidden="true">☆</span><span class="sticker-star star-two" aria-hidden="true">✦</span><span class="sticker-doodle doodle-one" aria-hidden="true">〰</span><span class="sticker-heart intro-heart" aria-hidden="true">♡</span>
+  <p class="eyebrow intro-eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+  <div class="envelope-stage" id="envelope" role="button" tabindex="0" aria-label="Tap to open the birthday envelope">
+    <img class="closed-envelope" src="public/images/vintage-envelope.png" alt="A vintage ivory envelope sealed with red wax">
+    <div class="open-envelope" aria-hidden="true">
+      <div class="inside-paper"></div><div class="back-flap"></div>
+      <article class="birthday-note" id="birthdayNote">
+        <p class="note-kicker">A SPECIAL DELIVERY</p>
+        <div class="note-sparkle">✦ &nbsp; ✧ &nbsp; ✦</div>
+        <h1>Happy<br><em>Birthday,</em><br>Immmy!</h1>
+        <p class="note-little">Imma is mine 😛</p>
+        <span class="note-heart">♡</span>
+      </article>
+      <div class="front-left"></div><div class="front-right"></div><div class="front-bottom"></div>
     </div>
+    <span class="envelope-hint-seal">TAP TO OPEN</span>
   </div>
-  <p class="tap-hint" id="tapHint">Tap the gold seal to open your surprise</p>
-  <div class="plane-trail"><span class="plane">✈</span><span>a little happiness is on its way</span></div>
+  <p class="tap-hint" id="tapHint">A little surprise is waiting inside…</p>
+  <div class="scroll-reveal-prompt" id="scrollPrompt"><span>✦ &nbsp; YOUR LITTLE SURPRISE IS JUST BEGINNING &nbsp; ✦</span><strong>Scroll to unwrap the memories</strong><b>↓</b></div>
+  <div class="plane-trail"><svg class="paper-plane" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 39 111 5 78 82 57 54 8 39Z"/><path d="m8 39 103-34-54 49-19 28 8-28"/><path d="m57 54 54-49"/></svg><span>a little happiness is on its way</span></div>
   <div class="intro-foot">✦ &nbsp; MADE WITH A LITTLE EXTRA LOVE &nbsp; ✦</div>
 </section>
 
 <div id="inside" class="hidden">
 <section class="hero section">
-  <p class="eyebrow reveal">TODAY IS ALL ABOUT YOU 🎀</p>
+  <p class="eyebrow reveal">TODAY IS ALL ABOUT YOU</p>
   <h2 class="hero-title reveal">Happy Birthday,<br><em>Immmy</em><i>.</i></h2>
   <p class="hero-copy reveal">A little world, made for a girl who makes ordinary days feel special.</p>
   <div class="meaning reveal"><small>A TINY NAME FACT</small><strong>“Immmy” — Imma is mine 😛</strong></div>
@@ -36,12 +44,12 @@
 </section>
 
 <section class="section memories">
-  <header class="section-head reveal"><p class="eyebrow">LITTLE PIECES OF FOREVER 📸</p><h2>Our little <em>memories</em></h2><p>Some moments deserve their own little place in the scrapbook.</p></header>
+  <header class="section-head reveal"><p class="eyebrow">LITTLE PIECES OF FOREVER</p><h2>Our little <em>memories</em></h2><p>Some moments deserve their own little place in the scrapbook.</p></header>
   <div class="scrapbook">
     <figure class="polaroid p1 reveal"><span class="tape"></span><img src="public/images/photo-01.jpg" alt="Memory one"><figcaption>more moments like this</figcaption><b class="pin">✦</b></figure>
     <figure class="polaroid p2 reveal"><span class="tape"></span><img src="public/images/photo-02.jpg" alt="Memory two"><figcaption>my kind of chaos</figcaption><b class="heart">♡</b></figure>
     <figure class="polaroid p3 reveal"><span class="tape"></span><img src="public/images/photo-03.jpg" alt="Memory three"><figcaption>never growing up</figcaption><b class="pin pin2">✧</b></figure>
-    <span class="camera">📷</span><span class="disco">🪩</span><span class="sparkles">✧ ✦</span>
+    <span class="sticker-camera" aria-hidden="true"><i></i><b></b></span><span class="sticker-disco" aria-hidden="true"><i></i></span><span class="sticker-star scrapbook-star">✧</span><span class="doodle-arrow">↶</span><span class="memory-tiles">M E M O R I E S</span>
     <p class="memory-quote reveal">“If I could keep a few moments in my pocket,<br>some of them would be with you.”</p>
   </div>
 </section>
@@ -58,7 +66,7 @@
       <p>Keep being your chaotic, lovely self. The world is a better place with you in it. And please, never stop being this ridiculously iconic. 😛</p>
     </div>
     <div class="signoff">with lots of love,<strong>your favourite human (obviously)</strong></div><div class="stamp2">FOR<br>YOU</div>
-  </article><span class="letter-bow">🎀</span><span class="letter-heart">♡</span>
+  </article><span class="sticker-bow letter-bow" aria-hidden="true"><i></i><b></b><em></em></span><span class="letter-heart">♡</span>
 </section>
 
 <section class="section wish-section">
@@ -70,8 +78,8 @@
 </section>
 
 <section class="section postscript">
- <div class="post-bow">🎀</div><article class="post-card reveal"><p class="eyebrow">ONE LAST LITTLE THING</p><div class="post-emoji">💌 ✨ 🧸</div><h2>Sending you a pocketful<br>of <em>happy</em>.</h2><p>May your days be soft, your laughs be loud, and your camera roll be full of lovely little moments.</p><strong>always cheering for you ♡</strong></article>
- <span class="flying-plane">✈</span>
+ <span class="sticker-bow post-bow" aria-hidden="true"><i></i><b></b><em></em></span><article class="post-card reveal"><p class="eyebrow">ONE LAST LITTLE THING</p><div class="post-ornament">✦ &nbsp; ♡ &nbsp; ✦</div><h2>Sending you a pocketful<br>of <em>happy</em>.</h2><p>May your days be soft, your laughs be loud, and your camera roll be full of lovely little moments.</p><strong>always cheering for you ♡</strong></article>
+ <svg class="flying-plane" viewBox="0 0 120 90" aria-hidden="true"><path d="M8 39 111 5 78 82 57 54 8 39Z"/><path d="m8 39 103-34-54 49-19 28 8-28"/><path d="m57 54 54-49"/></svg>
 </section>
 <footer>MADE ESPECIALLY FOR IMMMY &nbsp; ✦ &nbsp; WITH LOVE</footer>
 </div></main><script src="script.js"></script></body></html>
