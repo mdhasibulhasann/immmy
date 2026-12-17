@@ -1,7 +1,7 @@
-# Immmy Birthday Scrapbook — V4
+# Immmy Birthday Scrapbook — V5
 
-## Visual update
-Burgundy textured-paper background, vintage scrapbook sticker details (ribbon bow, hand-drawn stars, camera, disco ball, doodles), and a larger folded-paper airplane. The modern emoji decorations have been replaced with drawn/illustrated elements.
+## V5 fix
+The opening animation is corrected: the birthday note now slides upward and stays in front of the envelope's folded front panels. The rear flap folds behind the note instead of covering it. The envelope art, scrapbook sections, styling, paper-plane illustration, and music controls are retained.
 
 ## Add your photos
 Put these files in `public/images/`:
@@ -10,8 +10,11 @@ Put these files in `public/images/`:
 - `photo-03.jpg` — third Polaroid
 - `photo-04.jpg` — photo inside the birthday letter
 
-## Add background music
-Put your MP3 at `public/audio/birthday-music.mp3`. Mobile browsers may block autoplay until the visitor taps the envelope; the music toggle remains available.
+Keep `vintage-envelope.png` in the same folder.
 
-## Run / deploy
-Open `index.html` with Live Server or deploy this folder as a static site. No build step is required.
+## Add background music
+Put your MP3 at `public/audio/birthday-music.mp3`.
+Mobile browsers may block autoplay until the visitor taps the envelope; the music toggle remains available.
+
+## Deploy
+Deploy this folder as a static site to Vercel, Netlify, or GitHub Pages. No build step is required.

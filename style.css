@@ -109,3 +109,24 @@ body:before{z-index:0}
 main{position:relative;z-index:1}
 .opening-plane{position:fixed;z-index:60;left:-85px;top:48%;width:92px;height:70px;fill:#f4eadb;stroke:#a77b54;stroke-width:2.2;stroke-linejoin:round;pointer-events:none;filter:drop-shadow(0 5px 3px #1c050b88);animation:openingPlane 2.7s ease forwards}
 .opening-plane path:nth-child(2){fill:#d7c3a6}.opening-plane path:nth-child(3){fill:none;stroke:#9d754e;stroke-width:1.5}
+
+/* V5 FIX: let the birthday card slide OUT of the envelope, above its front folds. */
+.envelope-stage .open-envelope{overflow:visible;}
+.envelope-stage .inside-paper{z-index:0;}
+.envelope-stage .back-flap{z-index:1;backface-visibility:visible;}
+.envelope-stage .birthday-note{z-index:3;}
+.envelope-stage .front-left,
+.envelope-stage .front-right,
+.envelope-stage .front-bottom{z-index:6;}
+.envelope-stage.open .back-flap{z-index:1;transform:rotateX(180deg);}
+.envelope-stage.open .birthday-note{
+  z-index:8;
+  transform:translateY(-12%);
+  box-shadow:0 15px 28px #2c0a124d,0 2px 5px #44200e35;
+}
+.envelope-stage.open .front-left,
+.envelope-stage.open .front-right,
+.envelope-stage.open .front-bottom{z-index:6;}
+@media(max-width:390px){
+  .envelope-stage.open .birthday-note{transform:translateY(-12%);}
+}
